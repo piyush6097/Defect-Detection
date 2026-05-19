@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inspection Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 10px; }
+        .content { margin-top: 20px; }
+        .status-pass { color: green; font-weight: bold; }
+        .status-fail { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Automated Visual Inspection Report</h1>
+        <p>Date: {{ date }}</p>
+    </div>
+    <div class="content">
+        <h3>Part Information</h3>
+        <p><strong>Part ID:</strong> {{ part_id }}</p>
+        <p><strong>Inspection Status:</strong> <span class="{{ status_class }}">{{ status }}</span></p>
+        <p><strong>AI Confidence:</strong> {{ confidence }}%</p>
+        <hr>
+        <h3>Defect Details</h3>
+        <p>{{ defect_description }}</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+data/mvtec/
+data/yolo_format/
+__pycache__/
+*.pyc
+src/runs/
+src/yolov8n.pt
+.DS_Store
